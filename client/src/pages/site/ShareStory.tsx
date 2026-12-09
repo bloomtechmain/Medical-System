@@ -6,7 +6,7 @@ import { TONES, type Tone } from '../../components/site/tones';
 import { Leaf } from '../../components/landing/Shapes';
 import { contactApi } from '../../services/api';
 
-const sendError = (err: any): string => err?.response?.data?.message || 'Could not send right now. Please try again, or email help@suwale.com.';
+const sendError = (err: any): string => err?.response?.data?.message || 'Could not send right now. Please try again, or email support@suwela.com.';
 
 const GRADIENT_BTN = { backgroundColor: '#13A58F', backgroundImage: 'linear-gradient(90deg, #1598E9, #13A58F)' };
 

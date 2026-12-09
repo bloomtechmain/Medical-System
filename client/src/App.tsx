@@ -269,6 +269,8 @@ export default function App() {
           /register above. A logged-in patient looking up the privacy policy
           should get the privacy policy. */}
       <Route path="/privacy" element={<PrivacyPolicy />} />
+      {/* The published policy text cites /privacy-policy as its address. */}
+      <Route path="/privacy-policy" element={<Navigate to="/privacy" replace />} />
       <Route path="/terms"   element={<Terms />} />
 
       {/* Admin routes */}

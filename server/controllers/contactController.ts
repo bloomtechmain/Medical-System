@@ -4,7 +4,7 @@ import { logger } from '../config/logger';
 
 // Every public website form (Help contact, Share your story, newsletter
 // sign-up) lands in one inbox. CONTACT_INBOX overrides it per environment.
-const inbox = (): string => process.env.CONTACT_INBOX || 'help@suwale.com';
+const inbox = (): string => process.env.CONTACT_INBOX || 'support@suwela.com';
 
 const esc = (v: unknown): string =>
   String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
