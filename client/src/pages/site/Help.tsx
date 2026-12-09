@@ -100,7 +100,13 @@ const FAQS: { topic: Topic; q: string; a: string[] }[] = [
     'You get a PDF with your vitals, consultations, lab tests and uploaded documents.',
   ]},
   { topic: 'Patients', q: 'Do patients pay anything?', a: [
-    'No — every patient feature on Suwela is free.',
+    'Opening an account and keeping your health record are free.',
+    'Consultation, medicine and test fees are set by the doctor, pharmacy or laboratory.',
+    'Any fee, including a booking fee, is always shown before you confirm.',
+  ]},
+  { topic: 'Patients', q: 'Can I use Suwela in an emergency?', a: [
+    'No — Suwela is not an emergency service and nobody monitors it for emergencies.',
+    'Call 1990 (Suwa Seriya ambulance) or 119, or go to the nearest hospital.',
   ]},
 
   { topic: 'Doctors', q: 'How do I write a prescription?', a: [
@@ -196,6 +202,12 @@ const FAQS: { topic: Topic; q: string; a: string[] }[] = [
     'You, and only the doctors whose access requests you accepted.',
     'Organizations cannot see each other\'s data.',
     'Access to medical records is written to an audit log.',
+    'We never sell your health information or use it for advertising.',
+  ]},
+  { topic: 'Account & security', q: 'Where is my data stored?', a: [
+    'On Amazon Web Services in Mumbai, India, encrypted in transit and at rest.',
+    'This is allowed under section 26 of the Personal Data Protection Act.',
+    'Read the Privacy Policy for full details, or contact our Data Protection Officer at dilantha@suwela.com.',
   ]},
   { topic: 'Account & security', q: 'My account says it has been deactivated.', a: [
     'A deactivated account cannot sign in.',

@@ -214,7 +214,7 @@ export function SiteFooter() {
           <p className="text-center sm:text-left">
             © {new Date().getFullYear()} Suwela Medical Hub. Built by BloomTech.
             <span className="mx-2">·</span>
-            <Link to="/compliance#regulations" className="hover:text-white">FTC Health Breach Notification Rule</Link>
+            <Link to="/compliance#regulations" className="hover:text-white">Personal Data Protection Act compliance</Link>
           </p>
           <p>Made in Sri Lanka 🇱🇰</p>
         </div>
@@ -319,9 +319,12 @@ export function CtaBand({ title, subtitle }: { title: string; subtitle: string }
   );
 }
 
+// overflow-x-clip, not -hidden: hidden makes this a scroll container, which
+// silently breaks position:sticky in any page (e.g. the legal pages' contents
+// sidebar). clip trims the floating shapes the same way.
 export function SitePage({ children }: { children: ReactNode }) {
   return (
-    <div className="min-h-screen bg-white text-suwela-ink overflow-x-hidden">
+    <div className="min-h-screen bg-white text-suwela-ink overflow-x-clip">
       <SiteNav />
       {children}
       <SiteFooter />
